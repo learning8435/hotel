@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotal Booking</title>
+    <link rel="shortcut icon" href="image/favicon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/slick-theme.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header Section====================== -->
+        <div class="header">
+            <button class="menu_btn">
+                <i class="fa fa-bars menu_icon1" aria-hidden="true"></i>
+                <i class="fa fa-times menu_icon2" aria-hidden="true"></i>
+            </button>
+            <div class="logo">
+                <a href="index.html"><img src="image/logo.svg" alt=""></a>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li class="menu_icon3"><span><i class="fa fa-times" aria-hidden="true"></i></span></li>
+                    <li>
+                        <a href="#">home</a>
+                    </li>
+                    <li>
+                        <a href="#">about</a>
+                    </li>
+                    <li>
+                        <a href="#">blog's</a>
+                    </li>
+                    <li>
+                        <a href="#">Location</a>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="login_btn">
+                <button type="button">Login <i class="fa fa-lock" aria-hidden="true"></i></button>
+            </div>
+        </div>
+
+        <!-- banner Section====================== -->
+        <div class="banner">
+            <div class="banner_inner">
+                <div class="banner_left">
+                    <h1>Your perfect home away from home</h1>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <button type="button">
+                        <span>
+                            <img src="image/Vector.svg" alt="">
+                        </span>
+                        <h5>Watch video</h5>
+                    </button>
+                </div>
+                <div class="banner_right">
+                    <div class="banner_image">
+                        <img src="image/image.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="filter_search">
+                <div class="filter_inner">
+                    <div class="filter_box">
+                        <div class="filter_btn filter_loacation">
+                            <span><img src="image/location.svg" alt=""></span>
+                            <div class="location">
+                                <p>Location</p>
+                                <select>
+                                    <option value="">United States</option>
+                                    <option value="">Noida</option>
+                                    <option value="">Delhi</option>
+                                    <option value="">Banglore</option>
+                                </select>
+                                
+                            </div>
+                        </div>
+                        <div class="filter_btn filter_checkin">
+                            <span><img src="image/date.svg" alt=""></span>
+                            <div class="checkin">
+                                <p>Chack in</p>
+                                <input type="date" value="2024-09-21">
+                            </div>
+                        </div>
+                        <div class="filter_btn filter_checkout">
+                            <span><img src="image/date.svg" alt=""></span>
+                            <div class="checkout">
+                                <p>Chack out</p>
+                                <input type="date" value="2024-09-29">
+                            </div>
+                        </div>
+                        <div class="filter_btn filter_rooms">
+                            <span><img src="image/user.svg" alt=""></span>
+                            <div class="rooms">
+                                <p>Rooms for</p>
+                                <select>
+                                    <option value="" disabled selected>room</option>
+                                    <option value="">2 room</option>
+                                    <option value="">3 room</option>
+                                    <option value="">4 room</option>
+                                    <option value="">5 room</option>
+                                    <option value="">6 room</option>
+                                </select>
+                                <select>
+                                    <option value="" disabled selected>guests</option>
+                                    <option value="">2 guests</option>
+                                    <option value="">3 guests</option>
+                                    <option value="">4 guests</option>
+                                    <option value="">5 guests</option>
+                                    <option value="">6 guests</option>
+                                    <option value="">7 guests</option>
+                                    <option value="">8 guests</option>
+                                    <option value="">9 guests</option>
+                                    <option value="">10 guests</option>
+                                    <option value="">11 guests</option>
+                                    <option value="">12 guests</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter_search_btn">
+                        <button type="button">Search...</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hotal Image list==================== -->
+        <div class="hotal_list">
+            <div class="list_header">
+                <h1>Our most popular Hotels</h1>
+                <div class="list_content">
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <button type="button">View All</button>
+                </div>
+            </div>
+            <div class="list_gallery">
+                <div class="list_card">
+                    <div class="list_image">
+                        <!-- <img src="image/list1.png" alt=""> -->
+                         <img src="https://img.freepik.com/premium-photo/minsk-belarus-august-2017-columns-guestroom-hall-reception-modern-luxury-hotel_97694-7081.jpg?w=900" alt="">
+                    </div>
+                    <div class="list_details">
+                        <p class="list_place">London NW8 7JT England</p>
+                        <h1 class="list_title">Danubius Hotel Regents Park</h1>
+                        <div class="list_price">
+                            <span class="price">$200 Par Night</span>
+                            <span class="rating">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                                <span class="rating_number">4.8</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="list_card">
+                    <div class="list_image">
+                        <!-- <img src="image/list2.png" alt=""> -->
+                         <img src="https://img.freepik.com/premium-photo/big-hotelgreen-hotel-lao-hotel_1127771-3458.jpg?w=900" alt="">
+                    </div>
+                    <div class="list_details">
+                        <p class="list_place">London NW8 7JT England</p>
+                        <h1 class="list_title">The Resident Soho</h1>
+                        <div class="list_price">
+                            <span class="price">$200 Par Night</span>
+                            <span class="rating">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                                <span class="rating_number">4.8</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="list_card">
+                    <div class="list_image">
+                        <!-- <img src="image/list3.png" alt=""> -->
+                         <img src="https://img.freepik.com/premium-photo/luxurious-restaurant-hotel-has-modern-interior-design-soft-armchairs-served-tables-3d-rendering_295714-3792.jpg?w=826" alt="">
+                    </div>
+                    <div class="list_details">
+                        <p class="list_place">London NW8 7JT England</p>
+                        <h1 class="list_title">London Bridge Hotel</h1>
+                        <div class="list_price">
+                            <span class="price">$200 Par Night</span>
+                            <span class="rating">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                                <span class="rating_number">4.8</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Facilities========================== -->
+        <div class="facilities">
+            <div class="facilities_left">
+                <div class="facilities_content">
+                    <h1>We do our best facilities provide you</h1>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy</p>
+                    <a href="#">Contact Now</a>
+                </div>
+            </div>
+            <div class="facilities_right">
+                <div class="facilities_card">
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                    <div class="facilities_box">
+                        <span><img src="image/workspace 1.svg" alt=""></span>
+                        <p>Private Workspace</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Discover History==================== -->
+        <div class="discover">
+            <div class="discover_left">
+                <div class="discover_image">
+                    <img src="image/discover.png" alt="">
+                </div>
+            </div>
+            <div class="discover_right">
+                <div class="discover_content">
+                    <h1>Discover our History</h1>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's </p>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    <a href="#">Explore More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial Section====================== -->
+        <div class="testimonial">
+            <div class="testimonial_inner">
+                <div class=" testimonial_box">
+                    <div class="testimonial_slider">
+                        <div class="testimonial_left">
+                            <div class="testimonial_content">
+                                <p><i class="fa fa-quote-left quote" aria-hidden="true"></i> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.  <i class="fa fa-quote-right" aria-hidden="true"></i></p>
+                                <h3>Alexandr Ivchenko</h3>
+                                <span>Businessman</span>
+                            </div>
+                        </div>
+                        <div class="testimonial_right">
+                            <div class="testimonial_image">
+                                <img src="image/testimonial.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" testimonial_box">
+                    <div class="testimonial_slider">
+                        <div class="testimonial_left">
+                            <div class="testimonial_content">
+                                <p><i class="fa fa-quote-left quote" aria-hidden="true"></i> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+                                <h3>Alexandr Ivchenko</h3>
+                                <span>Businessman</span>
+                            </div>
+                        </div>
+                        <div class="testimonial_right">
+                            <div class="testimonial_image">
+                                <img src="image/testimonial.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" testimonial_box">
+                    <div class="testimonial_slider">
+                        <div class="testimonial_left">
+                            <div class="testimonial_content">
+                                <p><i class="fa fa-quote-left quote" aria-hidden="true"></i> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+                                <h3>Alexandr Ivchenko</h3>
+                                <span>Businessman</span>
+                            </div>
+                        </div>
+                        <div class="testimonial_right">
+                            <div class="testimonial_image">
+                                <img src="image/testimonial.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Client=============================== -->
+        <div class="our_client">
+            <div class="companies">
+                <marquee behavior="alternate" scrollamount="5" direction="left" loop="infinite">
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony5.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony5.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="companies_box">
+                        <div class="companies_img">
+                            <img src="image/compony5.png" alt="">
+                        </div>
+                    </div>
+                </marquee>
+            </div>
+        </div>
+
+        <!-- Map Section============================== -->
+        <div class="map">
+            <div class="map_inner">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12422.115333546426!2d-77.0189932004909!3d38.889020462012404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b828d32c69bb%3A0xffb704728ee19592!2sSupreme%20Court%20of%20the%20United%20States!5e0!3m2!1sen!2sin!4v1726728336377!5m2!1sen!2sin" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="contact_box">
+                    <div class="contact">
+                        <div class="contact_left">
+                            <h1>Location of our Hotelos</h1>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's </p>
+                        </div>
+                        <div class="contact_right">
+                            <div class="contact_btn">
+                                <input type="email" placeholder="Enter your email">
+                                <button type="button">Contact</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Section============== -->
+        <div class="footer">
+            <div class="footer_inner">
+                <div class="footer_left">
+                    <div class="logo">
+                        <img src="image/logo.svg" alt="">
+                    </div>
+                    <div class="description">
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                    </div>
+                    <div class="social_icon">
+                        <span><a href="#"><i class="fa fa-facebook-square" aria-hidden="true"></i></a></span>
+                        <span><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></span>
+                        <span><a href="#"><i class="fa fa-google" aria-hidden="true"></i></a></span>
+                    </div>
+                </div>
+                <div class="footer_right">
+                    <div class="footer_menu">
+                        <div class="menu_item">
+                            <h1><a href="#">Home</a></h1>
+                            <ul>
+                                <li><a href="#">Booking</a></li>
+                                <li><a href="#">Facilities</a></li>
+                                <li><a href="#">Location</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div class="menu_item">
+                            <h1><a href="#">Help</a></h1>
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Help center</a></li>
+                                <li><a href="#">Privacy policy</a></li>
+                                <li><a href="#">FAQs</a></li>
+                            </ul>
+                        </div>
+                        <div class="menu_item">
+                            <h1><a href="#">Get the app</a></h1>
+                            <ul>
+                                <li><a href="#">iOS app</a></li>
+                                <li><a href="#">Android app</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loader Image================ -->
+        <div id="loader_image">
+            <img src="image/page-loading-old.gif" alt="">
+        </div>
+
+    </div>
+
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
